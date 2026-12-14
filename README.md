@@ -1,4 +1,4 @@
-# navraja-aws-tf-infra-platform
+# AWS Terraform project template
 # Introducion
 ## General style of Terraform code
 The following article from gcp can be used as a great reference of patterns to avoid <https://docs.cloud.google.com/docs/terraform/best-practices/general-style-structure>
